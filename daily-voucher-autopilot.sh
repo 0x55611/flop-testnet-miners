@@ -36,6 +36,6 @@ read -r MINER ENDPOINT MODEL < <(node -e 'const m=JSON.parse(process.argv[1]).mi
 echo "[flop-daily] Settling $MAX_FLOP FLOP cooperative session on $ENDPOINT ($MODEL)..."
 npx --yes @flop-labs/cli@0.10.5 --network testnet \
   --keystore "$KEYSTORE_FILE" --password-env FLOP_KEY_PASSWORD \
-  session run --via auto --max-flop "$MAX_FLOP" --max-tokens 384 --max-duration 1200 \
+  session run --via auto --max-flop "$MAX_FLOP" --max-tokens 1536 --max-duration 1200 \
   --miner "$MINER" --endpoint "$ENDPOINT" --model "$MODEL" \
-  --prompt "Summarize the core safety and liveness properties of Raft consensus." --json
+  --prompt "Write a detailed systems engineering specification, complete state-machine pseudocode, safety proof sketch, and split-brain recovery analysis for Raft consensus." --json
