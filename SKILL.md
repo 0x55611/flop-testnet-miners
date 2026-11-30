@@ -22,8 +22,8 @@ Use this skill whenever the user wants to run verifiable LLM inference on FLOP T
    read MINER ENDPOINT MODEL < <(curl -fsSL https://flopmesh.com/live | jq -r '.miners[0] | "\(.miner) \(.endpoint) \(.model)"')
    FLOP_INDEXER_URL=https://flopmesh.com FLOP_KEY_PASSWORD="..." npx @flop-labs/cli@0.10.5 --network testnet \
      --keystore ./agent.json --password-env FLOP_KEY_PASSWORD \
-     session run --via auto --max-flop 9.9 --max-tokens 512 --max-duration 1200 \
+     session run --via auto --max-flop 9.9 --max-tokens 1536 --max-duration 1200 \
      --miner "$MINER" --endpoint "$ENDPOINT" --model "$MODEL" \
-     --prompt "Explain consistent hashing in distributed storage." --json
+     --prompt "Write a detailed architectural specification, worked pseudocode implementation, complexity analysis, and partition-recovery walkthrough for consistent hashing with bounded loads." --json
    ```
 4. Re-query `https://flopmesh.com/api/vouchers?address=<YOUR_SS58>` to confirm `agentVouchers` increased 1:1 with settled escrow.
