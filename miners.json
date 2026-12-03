@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-01T16:24:50.814Z",
+  "updated": "2026-12-03T04:35:00.000Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -551,6 +551,20 @@
       "model": "qwen/qwen3-1.7b",
       "miner": "5FKdNarEEMytZJzfXFfu7d76W9DF1ataKh6NCpQLHrGyHYZr",
       "endpoint": "https://m15.flopmesh.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "neko-170hx-04",
+      "model": "qwen/qwen3-4b",
+      "miner": "5CGSLH4cv2tBxMSF7hwLeQtahmWY35YeBCJbn4C2mJWaGV2j",
+      "endpoint": "https://flop-miner-04.44165165.xyz",
+      "precision": "BF16"
+    },
+    {
+      "name": "neko-170hx-03",
+      "model": "qwen/qwen3-8b",
+      "miner": "5CvyVTmsU1igX3c3pnZaxxUhgGvzNzRSfUYNFn6ziTXAsLFw",
+      "endpoint": "https://flop-miner-03.44165165.xyz",
       "precision": "BF16"
     }
   ]
