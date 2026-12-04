@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-04T10:15:00.000Z",
+  "updated": "2026-12-04T10:40:00.000Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -593,6 +593,27 @@
       "model": "qwen/qwen3-14b",
       "miner": "5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ",
       "endpoint": "https://m17.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m05",
+      "model": "qwen/qwen3-4b",
+      "miner": "5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R",
+      "endpoint": "https://m05.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m22",
+      "model": "qwen/qwen3-14b",
+      "miner": "5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq",
+      "endpoint": "https://m22.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m11",
+      "model": "qwen/qwen3-4b",
+      "miner": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
+      "endpoint": "https://m11.euinfer.stream",
       "precision": "BF16"
     }
   ]
