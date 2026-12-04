@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-04T10:40:00.000Z",
+  "updated": "2026-12-04T11:40:00.000Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -614,6 +614,13 @@
       "model": "qwen/qwen3-4b",
       "miner": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
       "endpoint": "https://m11.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m02",
+      "model": "qwen/qwen3-8b",
+      "miner": "5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v",
+      "endpoint": "https://m02.euinfer.stream",
       "precision": "BF16"
     }
   ]
