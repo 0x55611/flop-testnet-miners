@@ -2596,6 +2596,30 @@
       "miner": "5ERownHuFSf1zrbn8EueVUxuYuXeEqvCK1iwadDeGbD4iNPk",
       "endpoint": "https://miner1.passingthrough.studio",
       "precision": "BF16"
+    },
+        {
+      "name": "vnodee-gpu0",
+      "operator": "danikone63",
+      "model": "qwen/qwen3-8b",
+      "miner": "5Gh4iLZwrfV4QcNb4MuxmGzenF86CMKQ1N8eZYRVuHomHnH3",
+      "endpoint": "https://gpu0.vnodee.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "vnodee-gpu2",
+      "operator": "danikone63",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "miner": "5G6zMnU6sTQYHSZxYA5sGA67nNge2vfSrjXWrCXd6LqpkAHe",
+      "endpoint": "https://gpu2.vnodee.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "vnodee-gpu4",
+      "operator": "danikone63",
+      "model": "qwen/qwen3-8b",
+      "miner": "5GH5cy9Q22BMnMF5ft42Zr5YuC3DJxFCsvQXvJEhtVtBVisZ",
+      "endpoint": "https://gpu4.vnodee.site",
+      "precision": "BF16"
     }
   ]
 }
