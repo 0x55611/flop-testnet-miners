@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-04T19:55:00Z",
+  "updated": "2026-12-05T02:17:14Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -143,10 +143,11 @@
     },
     {
       "name": "bn-tn18",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen3-1.7b",
       "miner": "5FnkgBSJtMBRG5iT4XDx4hKdgj1rjgJxT1p7a57y8zcsbvG8",
       "endpoint": "https://m18.mn.brilliantnodes.com",
-      "precision": "BF16"
+      "precision": "BF16",
+      "operator": "Brilliant Nodes"
     },
     {
       "name": "m31",
@@ -1464,7 +1465,7 @@
     {
       "name": "flopminer-m29",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-14b",
       "miner": "5Do2nproFGiDquks896ikx5jJx8KFiu2Jijtb8wbaP6Y6HVM",
       "endpoint": "https://m29.flopminer.com",
       "precision": "BF16"
@@ -1480,7 +1481,7 @@
     {
       "name": "flopminer-m19",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-8b",
       "miner": "5EeQX9h1MuymATYh6Svu2PiJQoQ6kVYzXf77D1zy6EEKPxLJ",
       "endpoint": "https://m19.flopminer.com",
       "precision": "BF16"
@@ -2320,7 +2321,7 @@
     {
       "name": "flopminer-m03",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-14b",
       "miner": "5Hg59NYJPzon9L723DJQBB2cvNP7fQ88m8SSnuXzYW31qDQb",
       "endpoint": "https://m03.flopminer.com",
       "precision": "BF16"
@@ -2472,7 +2473,7 @@
     {
       "name": "flopminer-m21",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-14b",
       "miner": "5HfuBDCTauS4zwrZFXCvTcHnynTGwfMp3Tr4uukNw7FdEKTB",
       "endpoint": "https://m21.flopminer.com",
       "precision": "BF16"
@@ -2496,7 +2497,7 @@
     {
       "name": "flopminer-m28",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-14b",
       "miner": "5DxybEmT7njxm1XbpPvszEF6WppHSG1Aksjk3tc86Ga37pr4",
       "endpoint": "https://m28.flopminer.com",
       "precision": "BF16"
@@ -2552,9 +2553,9 @@
     {
       "name": "leongzw-01",
       "operator": "leongzw",
-      "model": "qwen/qwen3-8b",
+      "model": "qwen/qwen3-4b",
       "miner": "5CM1cSWQn6XTJZ4do4AN2UuR21hLfEs5onm3cJTbubF5Cskk",
-      "endpoint": "https://192.204.62.187.sslip.io",
+      "endpoint": "https://m1.mnode.site",
       "precision": "BF16"
     },
     {
@@ -2624,7 +2625,7 @@
     {
       "name": "flopminer-m02",
       "operator": "kalilfong",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-8b",
       "miner": "5DjvwzULeqMSG1bKsdnEyUC9T12BUD5mUcGyjRLUW2KHccPA",
       "endpoint": "https://m02.flopminer.com",
       "precision": "BF16"
@@ -2653,7 +2654,7 @@
       "endpoint": "https://miner1.passingthrough.studio",
       "precision": "BF16"
     },
-        {
+    {
       "name": "vnodee-gpu0",
       "operator": "danikone63",
       "model": "qwen/qwen3-8b",
@@ -2675,6 +2676,102 @@
       "model": "qwen/qwen3-8b",
       "miner": "5GH5cy9Q22BMnMF5ft42Zr5YuC3DJxFCsvQXvJEhtVtBVisZ",
       "endpoint": "https://gpu4.vnodee.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "r2d2-m1",
+      "operator": "r2d2-flop",
+      "model": "qwen/qwen3-14b",
+      "miner": "5Df7LQWwJXjCsDvMaKtQ47fpTFbsiVjo1CvX7XFzvisgS55c",
+      "endpoint": "https://miner1.r2d2-flop.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "r2d2-m3",
+      "operator": "r2d2-flop",
+      "model": "qwen/qwen3-14b",
+      "miner": "5D2NGSkTwrDobJHBusty95Tst9BvV6AE5tqGgBAvvAtH6QQx",
+      "endpoint": "https://miner3.r2d2-flop.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "jeongson888-ada1",
+      "operator": "JeongSon888",
+      "model": "qwen/qwen3-8b",
+      "miner": "5G4XExk2LQynGpNWEpCit6bVrLLbM91314LBwva7oupVpEgG",
+      "endpoint": "https://ada1.jeongson888-flop.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "leongzw-02",
+      "operator": "leongzw",
+      "model": "qwen/qwen3-4b",
+      "miner": "5GQfmgXH482aQd2fPoseJ4dEjV5MZifrJSytEpYZmfPBGVkk",
+      "endpoint": "https://m2.mnode.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "leongzw-03",
+      "operator": "leongzw",
+      "model": "qwen/qwen3-4b",
+      "miner": "5FU4L9k69deB64Y2bjR6dp6xjQaBiPKBQJUACjFAbQcnc7Tq",
+      "endpoint": "https://m3.mnode.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "leongzw-04",
+      "operator": "leongzw",
+      "model": "qwen/qwen3-4b",
+      "miner": "5Fdvtybs2DzA63xkbmKFKtppfiGjkrVSWBoUsXbovNRRVuDx",
+      "endpoint": "https://m4.mnode.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "leongzw-05",
+      "operator": "leongzw",
+      "model": "qwen/qwen3-4b",
+      "miner": "5EFHXkrBaMvnAeqpoM1kJTTypW66Lvyo2xsX8sxtJRABYa77",
+      "endpoint": "https://m5.mnode.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "gpucave-03",
+      "operator": "AntoineBatou",
+      "model": "qwen/qwen3-4b",
+      "miner": "5FeH5uSVqdECgvYbRCmkTknBmyx3pjwDf3a34vBRte3gbjkD",
+      "endpoint": "https://miner3.gpucave.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "fourb-01",
+      "operator": "Lafourb",
+      "model": "qwen/qwen3-14b",
+      "miner": "5DenSpYFgFfVEdAdzKmzbUpMVfhpW1mNiNSx3Bo8yUwEZsii",
+      "endpoint": "https://tn.fourb.app",
+      "precision": "BF16"
+    },
+    {
+      "name": "kitemeridian-01",
+      "operator": "kitemeridian",
+      "model": "qwen/qwen3-8b",
+      "miner": "5GsDrkZ8o2MfsKSJkiJ9UuMHdFFAB6bF9UtCvei9MhEDJCiq",
+      "endpoint": "https://miner.kitemeridian.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "bn-tn17",
+      "operator": "Brilliant Nodes",
+      "model": "qwen/qwen3-1.7b",
+      "miner": "5HY1aDP7gVAK3vsjMP9pV4oEYKhsgPFZD8iHHNDgGh5i7wvG",
+      "endpoint": "https://m17.mn.brilliantnodes.com",
+      "precision": "BF16"
+    },
+    {
+      "name": "bn-tn37",
+      "operator": "Brilliant Nodes",
+      "model": "qwen/qwen3-1.7b",
+      "miner": "5CSbcjhEHpCFLyvWrR7oNdEmsgtVuqZixeXy5YbWkybgv3CR",
+      "endpoint": "https://m37.mn.brilliantnodes.com",
       "precision": "BF16"
     }
   ]
