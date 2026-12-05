@@ -2773,6 +2773,14 @@
       "miner": "5CSbcjhEHpCFLyvWrR7oNdEmsgtVuqZixeXy5YbWkybgv3CR",
       "endpoint": "https://m37.mn.brilliantnodes.com",
       "precision": "BF16"
+    },
+    {
+      "name": "babcoq-a40",
+      "operator": "villenavesebastien-sys",
+      "model": "qwen/qwen3-8b",
+      "miner": "5CcgsHuKndtEavLotwrsR1z5FjN6eakeGzw3j7ypb3SjZcR2",
+      "endpoint": "https://84-32-83-178.sslip.io",
+      "precision": "BF16"
     }
   ]
 }
