@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-04T15:20:22Z",
+  "updated": "2026-12-04T19:55:00Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -622,6 +622,110 @@
       "precision": "BF16"
     },
     {
+      "name": "euinfer-m17",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-14b",
+      "miner": "5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ",
+      "endpoint": "https://m17.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m18",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-14b",
+      "miner": "5CahamFLKXZYh6FWz5Pf6H1voZsbAyPNVULMKbFqkGjEq4ms",
+      "endpoint": "https://m18.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m22",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-14b",
+      "miner": "5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq",
+      "endpoint": "https://m22.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m24",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-14b",
+      "miner": "5EjU4gBoCVVnQAnGJWHNwP4zT4iFvqZsv2whCpy3xkGyD5h7",
+      "endpoint": "https://m24.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m08",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-14b",
+      "miner": "5GU369GNErrB2TnGKu458F6kaq9n5wXK2d1Gj2MC6jcP8yEJ",
+      "endpoint": "https://m08.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m02",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-8b",
+      "miner": "5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v",
+      "endpoint": "https://m02.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m09",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-8b",
+      "miner": "5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A",
+      "endpoint": "https://m09.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m12",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-8b",
+      "miner": "5DSYHtudukwRwkdGQacgWMgrp2NF96qM6P4oTxxPA6dwz3dE",
+      "endpoint": "https://m12.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m21",
+      "operator": "euinfer",
+      "model": "qwen/qwen3-8b",
+      "miner": "5DEyiZZk4Bn69GAb6eP5r15ZRPUcZLpBBw8QCbd5s3e37Dgz",
+      "endpoint": "https://m21.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m01",
+      "operator": "euinfer",
+      "model": "qwen/qwen2.5-7b-instruct",
+      "miner": "5DX3i7hNgK9WstfBn28nBBTjzzLkZcNK2QXRSGn5ig6jNzaE",
+      "endpoint": "https://m01.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m05",
+      "operator": "euinfer",
+      "model": "qwen/qwen2.5-7b-instruct",
+      "miner": "5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R",
+      "endpoint": "https://m05.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m04",
+      "operator": "euinfer",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "miner": "5EWre5LiAR8J1JgxwAeu4h4iHtTgf3a987F2ZxBrRnen6SvX",
+      "endpoint": "https://m04.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
+      "name": "euinfer-m11",
+      "operator": "euinfer",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
+      "miner": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
+      "endpoint": "https://m11.euinfer.stream",
+      "precision": "BF16"
+    },
+    {
       "name": "euinfer-m16",
       "operator": "euinfer",
       "model": "qwen/qwen3-4b",
@@ -635,54 +739,6 @@
       "model": "qwen/qwen3-4b",
       "miner": "5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z",
       "endpoint": "https://m20.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m09",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-8b",
-      "miner": "5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A",
-      "endpoint": "https://m09.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m17",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-14b",
-      "miner": "5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ",
-      "endpoint": "https://m17.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m05",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-4b",
-      "miner": "5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R",
-      "endpoint": "https://m05.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m22",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-14b",
-      "miner": "5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq",
-      "endpoint": "https://m22.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m11",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-4b",
-      "miner": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
-      "endpoint": "https://m11.euinfer.stream",
-      "precision": "BF16"
-    },
-    {
-      "name": "euinfer-m02",
-      "operator": "euinfer",
-      "model": "qwen/qwen3-8b",
-      "miner": "5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v",
-      "endpoint": "https://m02.euinfer.stream",
       "precision": "BF16"
     },
     {
