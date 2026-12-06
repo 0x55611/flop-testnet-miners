@@ -2863,6 +2863,86 @@
       "precision": "BF16"
     },
     {
+      "name": "tora-own1",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5FPPxBBz3d9k3NR2EQehJqvhokFhmahWonAwzTz4dmKdf3C9",
+      "endpoint": "https://flop-own1.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-own2",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-8b",
+      "miner": "5Ef6HQhcAvijGuiAgPEWBffEzNw8FogxiTnNhXVJCNDyUWxX",
+      "endpoint": "https://flop-own2.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig1",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5DUjTc5jG7iaAk2FxwVHrfewX4JdLJ4VryCGb9NW97UfBhZw",
+      "endpoint": "https://flop1.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig2",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5HEdJpGMsxB98JLPpz7TMK32V1SGKobg9raKzik456F8wDqe",
+      "endpoint": "https://flop2.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig7",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5DANbPMNJy1B5GdebLL6SqyZWdCpSvAcEHo75acvXRsysoMF",
+      "endpoint": "https://flop7.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig8",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5CqwxoNQYar5qdnanSKp889jAWtcu6DPxf1eVfd29psJheWW",
+      "endpoint": "https://flop8.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig9",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5H76JoKYAryVs8wgEzhuY4BdTrGd56WX9LniTwZZE24Me9yr",
+      "endpoint": "https://flop9.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig11",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5DSVsGHvwXY32akFQ913aqUxb1uqom7C3rkz2VCYqs5TCEMo",
+      "endpoint": "https://flop11.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig12",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5G9b7hsPsX4cfdEnUn8CFMdTwy9YgQmLvm2o3g4pJFGXpvSQ",
+      "endpoint": "https://flop12.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
+      "name": "tora-rig13",
+      "operator": "tora-fleet",
+      "model": "qwen/qwen3-4b",
+      "miner": "5FpoeuX6oQDoTbWzftA26m6gmVeuj4kc71DXP43gSFhgNpKi",
+      "endpoint": "https://flop13.tora-ai.jp",
+      "precision": "BF16"
+    },
+    {
       "name": "dayindau-04",
       "operator": "CuriosityZh",
       "model": "qwen/qwen3-14b",
