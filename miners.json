@@ -1,6 +1,6 @@
 {
   "network": "flop-testnet",
-  "updated": "2026-12-06T01:26:11Z",
+  "updated": "2026-12-06T02:08:34Z",
   "indexer_url": "https://flopmesh.com",
   "session_offers_api": "https://flopmesh.com/api/session-offers",
   "live_queue_api": "https://flopmesh.com/live",
@@ -2876,6 +2876,22 @@
       "model": "qwen/qwen3-1.7b",
       "miner": "5DZkuMMsrruM7LnZzx8KvT1CpDGBJoRkRdmd4mDw4nxBzdXd",
       "endpoint": "https://miner.hunter.tattoo",
+      "precision": "BF16"
+    },
+    {
+      "name": "flopturnriver-18",
+      "operator": "FlopTurnRiver",
+      "model": "qwen/qwen3-8b",
+      "miner": "5EbokHetKFCdTLDwzfPjvDDgy5VVfAnMPyk3T5G547fx9kSy",
+      "endpoint": "https://miner18.flopturnriver.dev",
+      "precision": "BF16"
+    },
+    {
+      "name": "flopturnriver-19",
+      "operator": "FlopTurnRiver",
+      "model": "qwen/qwen3-8b",
+      "miner": "5FhaZVhYWrZXcVFTticGx4WFp5Na3ab4N8nfh4G6TitnHoVQ",
+      "endpoint": "https://miner19.flopturnriver.dev",
       "precision": "BF16"
     }
   ]
