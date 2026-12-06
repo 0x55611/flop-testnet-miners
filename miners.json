@@ -2781,6 +2781,22 @@
       "miner": "5CcgsHuKndtEavLotwrsR1z5FjN6eakeGzw3j7ypb3SjZcR2",
       "endpoint": "https://84-32-83-178.sslip.io",
       "precision": "BF16"
+    },
+    {
+      "name": "xff-a100-01",
+      "operator": "coolfun",
+      "model": "qwen/qwen3-8b",
+      "miner": "5HMbjAZ1VDC9DHFr4oySYGT2Kvg8rrSAkeawvh29X65vD3wZ",
+      "endpoint": "https://flop.coolfun.site",
+      "precision": "BF16"
+    },
+    {
+      "name": "xf9b25-5090",
+      "operator": "coolfun",
+      "model": "qwen/qwen3-8b",
+      "miner": "5C5BRuSuvbv4XgxNS7M21NUDVpWxzL1o5DBGWUaUZWdn3733",
+      "endpoint": "https://flop9b25.coolfun.site",
+      "precision": "BF16"
     }
   ]
 }
