@@ -1,8 +1,8 @@
 {
   "network": "testnet",
-  "updated_at": "2026-12-09T01:18:08Z",
+  "updated_at": "2026-12-09T21:00:00Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 27,
+  "count": 28,
   "miners": [
     {
       "name": "m01",
@@ -325,6 +325,18 @@
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "minEscrowFlop": 0.25,
       "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "rh-4090-8b",
+      "operator": "right-hand",
+      "miner": "5HEqF5wgHFzUWH2eaY23gYMbjFvmxSm57aBXByEUEmXvGYuc",
+      "endpoint": "https://43.160.196.171.sslip.io",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 4,
+      "recommendedEscrowFlop": 5.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
