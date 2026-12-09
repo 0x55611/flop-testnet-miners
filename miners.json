@@ -1,8 +1,8 @@
 {
   "network": "testnet",
-  "updated_at": "2026-12-08T07:14:11Z",
+  "updated_at": "2026-12-09T01:18:08Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 21,
+  "count": 27,
   "miners": [
     {
       "name": "m01",
@@ -253,6 +253,78 @@
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "minEscrowFlop": 1.74,
       "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "chaindeai-m1",
+      "operator": "ailin546",
+      "miner": "5G9WLrBNZynrwUbk8ogd11kYdRnyDQ8YPfyJh5M1Vud1bDzj",
+      "endpoint": "https://m1.chaindeai.org",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "nordgpu-m03",
+      "operator": "nordgpu",
+      "miner": "5CAUnvLJiGYXFCMeX2KiZJ3ErcR6RaMxZtS9WsrsJY8kXU7e",
+      "endpoint": "https://m03.nordgpu.trade",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 4.39,
+      "recommendedEscrowFlop": 4.89,
+      "maxTurns": 16,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "ada5",
+      "operator": "bluedragon-AIdev",
+      "miner": "5DqPdEXM9tCTNL65dkPuuzg9QeuG7CSYgp6HNBtQYt8oVAvR",
+      "endpoint": "https://ada5.testingforflop.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 0.1,
+      "recommendedEscrowFlop": 1.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "flop-miner1",
+      "operator": "Silk Nodes",
+      "miner": "5FRcmDSRve8NQgF2hVzyuzEK83XLJpEB5SaJsSY2wyCsiBDp",
+      "endpoint": "https://flop-miner1.silknodes.io",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 0.5,
+      "recommendedEscrowFlop": 2.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "flop-miner2",
+      "operator": "Silk Nodes",
+      "miner": "5EnKaXL9cL7HnYbxYbqohd6C5QEpcJBaVNkejzkHa44BwZ59",
+      "endpoint": "https://flop-miner2.silknodes.io",
+      "model": "qwen/qwen3-4b",
+      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
+      "minEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 4.5,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
+      "name": "bitctrl-a6000",
+      "operator": "BitCtrl",
+      "miner": "5H9PmC76RS32Qp8wuZqUv3W97ZVRxvZufHDrgkNAREwRGVNG",
+      "endpoint": "https://riga443.bitctrl.io",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "minEscrowFlop": 0.25,
+      "recommendedEscrowFlop": 2.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     }
